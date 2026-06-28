@@ -1,0 +1,6 @@
+keyboard
+pyperclip
+pynput
+numpy
+scipy
+Pillow
